@@ -12,6 +12,24 @@
 
 ---
 
+## About Andy | 关于作者
+
+### English
+
+**Ex-Tencent / Ex-Baidu AI Product Lead -> LLM Unicorn VP -> Serial Entrepreneur**
+
+- AI + Product Methodology: helping teams build great products with AI
+- Builder: creating open-source AI agents and tools
+
+### 中文
+
+**前腾讯/百度 AI 产品专家 -> 大模型独角兽 VP -> 持续创业者**
+
+- AI + 产品方法论：帮你用 AI 做出好产品
+- Builder：打造开源 AI Agent 和工具
+
+更多介绍见：[AIPMAndy/AIPMAndy](https://github.com/AIPMAndy/AIPMAndy)
+
 ## 项目是什么
 
 `教研发学产品全集` 是一套面向研发同学的产品能力开源训练体系，目标不是把研发训练成“写文档的人”，而是让研发具备以下能力：
@@ -24,6 +42,18 @@
 ## 一句话承诺（Product Essence）
 
 > 在 90 天内，帮助研发建立可落地的产品思维与交付方法，让每一次开发都更接近用户结果和业务结果。
+
+## AI产品经理课程（可带练）
+
+除了开源内容，我也提供 **AI产品经理课程**，专门面向研发同学，目标是让你真正学会做产品，而不是只学概念。
+
+- 课程定位：研发转产品思维、AI时代产品能力升级
+- 学习方式：方法讲解 + 真实项目带练 + 作业点评 + 复盘纠偏
+- 结果导向：从“能做功能”升级为“能定义价值、做取舍、跑验证、拿结果”
+
+你可以先用本仓库免费学习，再进入课程做系统化训练。
+
+课程咨询：微信 `AIPMAndy`
 
 ## 为什么需要这个项目
 
@@ -40,6 +70,14 @@
 - Tech Lead / 架构师 / 研发管理者
 - 希望降低“返工率、无效开发率、需求误解率”的团队
 - 希望让研发从“执行角色”升级为“业务伙伴”的组织
+- 希望系统学习 AI 产品经理方法并获得实战带练的人
+
+## 两种学习路径（按你的阶段选择）
+
+| 路径 | 适合人群 | 你会得到什么 |
+|------|------|------|
+| 开源自学版（本仓库） | 想低成本先建立体系的人 | 完整框架、模板、路线图、可直接上手的练习路径 |
+| 课程带练版（AI产品经理课程） | 想更快拿结果、需要反馈纠偏的人 | 系统课程 + 项目实战 + 作业点评 + 阶段复盘 + 个性化改进建议 |
 
 ## 方法论框架（融合 4 套能力）
 
@@ -110,6 +148,9 @@ cd teach-rd-product-handbook
 
 # 3) 从模板开始实践
 # 复制 templates/ 下模板，用你当前项目做一轮演练
+
+# 4) 如果你希望更快掌握并拿结果
+# 参加 AI产品经理课程（微信 AIPMAndy）
 ```
 
 ## 仓库结构
@@ -206,3 +247,4 @@ cd teach-rd-product-handbook
 
 - GitHub: [@AIPMAndy](https://github.com/AIPMAndy)
 - 商业合作: 微信 `AIPMAndy`
+- AI产品经理课程咨询: 微信 `AIPMAndy`
