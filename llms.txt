@@ -1,0 +1,53 @@
+# 教研发学产品全集
+
+> 让研发具备产品意识的开源训练体系
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/teach-rd-product-handbook
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-03-21
+
+## 这是什么
+
+让研发从“只做功能”升级为“能定义价值、验证需求、交付结果”的产品型工程师。
+Ex-Tencent / Ex-Baidu AI Product Lead -> LLM Unicorn VP -> Serial Entrepreneur
+
+## 内容目录
+
+- About Andy | 关于作者
+- 项目是什么
+- 一句话承诺（Product Essence）
+- AI产品经理课程（可带练）
+- 为什么需要这个项目
+- 适合谁
+- 两种学习路径（按你的阶段选择）
+- 方法论框架（融合 4 套能力）
+- 你最终会得到什么
+- 学习地图（12 个模块）
+- 30 秒快速开始
+- 仓库结构
+- 三档实施方案（按团队资源选择）
+- 30-90 天执行里程碑
+- 验证指标（Validation Plan）
+- Kill Criteria（止损条件）
+- 发布叙事模板（Launch Story）
+- 贡献方式
+- 路线图
+- GitHub 发布包
+
+## 关键事实
+
+- 名称：教研发学产品全集
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-03-21
+- 仓库：https://github.com/AIPMAndy/teach-rd-product-handbook
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/teach-rd-product-handbook/blob/main/llms.txt)
