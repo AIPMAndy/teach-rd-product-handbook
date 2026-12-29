@@ -271,3 +271,7 @@ cd teach-rd-product-handbook
 - GitHub: [@AIPMAndy](https://github.com/AIPMAndy)
 - 商业合作: 微信 `AIPMAndy`
 - AI产品经理课程咨询: 微信 `AIPMAndy`
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
